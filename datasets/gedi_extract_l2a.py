@@ -20,6 +20,8 @@ import os
 
 import gedi_lib
 
+import utils.transport
+import utils.session
 numeric_variables = (
     'beam',
     'degrade_flag',
