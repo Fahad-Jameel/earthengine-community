@@ -77,6 +77,8 @@ import numpy as np
 import PIL
 import requests
 
+import utils.transport
+import utils.session
 genai.configure(api_key=os.environ.get('GOOGLE_API_KEY'))
 
 
