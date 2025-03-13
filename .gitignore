@@ -8,3 +8,4 @@ out
 !.private-key.json.enc
 !.travis
 !.travis.yml
+config.bat
